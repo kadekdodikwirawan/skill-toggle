@@ -2,6 +2,8 @@
 
 Skill Toggle is a Windows tray app for installing and removing local skill packs. It starts with Superpowers configured and switched off.
 
+![Skill Toggle system tray menu and Settings window](screenshots/system-tray-and-setting.png)
+
 | Setting | Default |
 | --- | --- |
 | Superpowers source | `E:\tools\SKILLS\superpowers\skills` |
